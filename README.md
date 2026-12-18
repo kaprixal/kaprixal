@@ -1,4 +1,4 @@
-# Kirsten Sutantyo
+# Hi! I'm Kirsten :)
 
 I just graduated from the University of Toronto, where I studied Computer Science with a minor in Math. I like full stack development, product work and building tools for the communities I'm part of, especially in esports.
 
